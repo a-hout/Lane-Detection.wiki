@@ -27,6 +27,10 @@ Membres :
 1. Entrainer un modèle deep learning (CNN, etc.) et comparer avec notre algorithme naïf.
 2. L'algorithme prend de l'avance et prédit les directions à prendre pour se préparer (bounding boxes plus proche du centre de l'image? Spline?)
 
+## Dataset
+
+https://www.kaggle.com/datasets/thomasfermi/lane-detection-for-carla-driving-simulator
+
 ## Maquettes
 
 <img src="img/maquette_1.png" style="zoom:60%;" />
@@ -40,8 +44,3 @@ Membres :
 <img src="img/264.png" style="zoom:60%;" />
 
 <img src="img/195.png" style="zoom:60%;" />
-
-## Dataset
-
-https://www.kaggle.com/datasets/thomasfermi/lane-detection-for-carla-driving-simulator
-
