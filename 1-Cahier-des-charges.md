@@ -40,3 +40,8 @@ Membres :
 <img src="img/264.png" style="zoom:60%;" />
 
 <img src="img/195.png" style="zoom:60%;" />
+
+## Dataset
+
+https://www.kaggle.com/datasets/thomasfermi/lane-detection-for-carla-driving-simulator
+
