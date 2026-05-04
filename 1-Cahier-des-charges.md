@@ -2,8 +2,6 @@
 title: Cahier des charges - Lane Detection
 ---
 
-***Version en cours de développement - non définitif***
-
 Membres :
 
 - Hugo Dupoux
